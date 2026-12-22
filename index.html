@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopEase - E-Commerce Website</title>
+</head>
+<body>
+
+  <header>
+    <div class="brand">ShopEase</div>
+    <form class="search-bar">
+      <input type="search" placeholder="Search products, categories..." />
+      <button type="submit">Search</button>
+    </form>
+    <nav>
+      <a href="#hero">Home</a>
+      <a href="#categories">Categories</a>
+      <a href="#catalog">Products</a>
+      <button type="button" class="cart-trigger">Cart (<span>0</span>)</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero">
+      <h1>Welcome to ShopEase</h1>
+      <p>Browse electronics, wearables, accessories, and home essentials.</p>
+      <a href="#catalog">Shop Now</a>
+    </section>
+
+    <section id="controls">
+      <div id="categories">
+        <button type="button">All</button>
+        <button type="button">Electronics</button>
+        <button type="button">Wearables</button>
+        <button type="button">Accessories</button>
+        <button type="button">Home</button>
+      </div>
+      <div class="sort-controls">
+        <label for="sort-select">Sort by</label>
+        <select id="sort-select">
+          <option value="default">Featured</option>
+          <option value="low-high">Price: Low to High</option>
+          <option value="high-low">Price: High to Low</option>
+        </select>
+      </div>
+    </section>
+
+    <section id="catalog">
+      <article class="product-card">
+        <div class="product-media">Image</div>
+        <span class="product-category">Electronics</span>
+        <h2 class="product-title">TWS Wireless Earbuds</h2>
+        <p class="product-rating">4.5 / 5</p>
+        <p class="product-price">Rs. 2,499</p>
+        <button type="button">Details</button>
+        <button type="button">Add to Cart</button>
+      </article>
+    </section>
+
+    <dialog id="product-details-modal">
+      <header>
+        <h2>Product Details</h2>
+        <button type="button" aria-label="Close">×</button>
+      </header>
+      <div class="modal-body">
+        <div class="product-media">Image</div>
+        <span class="product-category">Category</span>
+        <h3 class="product-title">Product Name</h3>
+        <p class="product-price">Rs. 0</p>
+        <p class="product-description">Product description goes here.</p>
+        <button type="button">Add to Cart</button>
+      </div>
+    </dialog>
+
+    <aside id="cart-drawer">
+      <header>
+        <h2>Shopping Cart</h2>
+        <button type="button" aria-label="Close">×</button>
+      </header>
+      <ul class="cart-items">
+        <li class="cart-item">
+          <span class="item-name">TWS Wireless Earbuds</span>
+          <span class="item-price">Rs. 2,499</span>
+          <div class="quantity-controls">
+            <button type="button">−</button>
+            <span class="item-qty">1</span>
+            <button type="button">+</button>
+          </div>
+          <button type="button">Remove</button>
+        </li>
+      </ul>
+      <form class="promo-form">
+        <input type="text" placeholder="Promo code" />
+        <button type="submit">Apply</button>
+      </form>
+      <div class="cart-summary">
+        <p>Subtotal: <span>Rs. 0</span></p>
+        <p>Discount: <span>Rs. 0</span></p>
+        <p>Total: <span>Rs. 0</span></p>
+      </div>
+      <button type="button">Proceed to Checkout</button>
+    </aside>
+
+    <dialog id="checkout-modal">
+      <header>
+        <h2>Checkout</h2>
+        <button type="button" aria-label="Close">×</button>
+      </header>
+      <form class="checkout-form">
+        <fieldset>
+          <legend>Shipping Information</legend>
+          <label for="full-name">Full Name</label>
+          <input id="full-name" type="text" required />
+
+          <label for="address">Shipping Address</label>
+          <input id="address" type="text" required />
+
+          <label for="payment-method">Payment Method</label>
+          <select id="payment-method">
+            <option value="cod">Cash on Delivery</option>
+            <option value="card">Card</option>
+          </select>
+        </fieldset>
+        <p class="checkout-total">Total Payable: <span>Rs. 0</span></p>
+        <button type="submit">Place Order</button>
+      </form>
+    </dialog>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 ShopEase</p>
+  </footer>
+
+</body>
+</html>
